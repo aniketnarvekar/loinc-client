@@ -75,5 +75,6 @@ Sessionx.vim
 tags
 # Persistent undo
 [._]*.un~
+Makefile
 
 # End of https://www.toptal.com/developers/gitignore/api/rust-analyzer,rust,vim,macos
